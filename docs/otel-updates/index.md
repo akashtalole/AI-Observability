@@ -26,3 +26,4 @@ stability: pin versions and re-check before you rely on a name.*
 * [Weaver & conformance](weaver-conformance.md): checking, live-check, matchers, policies, CI, and results against this repo's demo apps.
 * [Other OpenTelemetry changes](other-changes.md): spec, Collector, SDK/instrumentation and non-GenAI semconv items.
 * [Adoption playbook](adoption-playbook.md): sequenced migration steps and a checklist.
+* [Detailed report](detailed-report.md): the whole story in one document, with reference architecture diagrams, also as a [PDF](../artifacts/otel-updates-report.pdf).

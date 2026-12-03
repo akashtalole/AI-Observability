@@ -118,6 +118,7 @@ nav:
       - Weaver & conformance: otel-updates/weaver-conformance.md
       - Other OTel changes: otel-updates/other-changes.md
       - Adoption playbook: otel-updates/adoption-playbook.md
+      - Detailed report (with PDF): otel-updates/detailed-report.md
   - Use cases (OSS stack):
       - Overview & quick start: use-cases/index.md
       - The shared stack: use-cases/stack.md

@@ -14,7 +14,7 @@ pre.mermaid{background:none;text-align:center}.admonition{border-left:4px solid 
 @media (max-width:900px){body{display:block}nav{position:static;height:auto;width:auto;border:0}}
 @media print{nav{display:none}body{display:block}main{max-width:none}section.page{break-before:page}}
 </style></head>
-<body><nav><h2>Contents</h2><a href="#p-index">Enterprise AI Observability Handbook</a><a href="#p-fundamentals-why-ai-observability">Why AI observability</a><a href="#p-fundamentals-llm-vs-traditional">How AI observability differs from traditional APM</a><a href="#p-fundamentals-telemetry-model">Telemetry model &amp; OpenTelemetry</a><a href="#p-architecture-reference-architecture">Reference architecture</a><a href="#p-architecture-design-patterns">Design patterns for AI observability</a><a href="#p-architecture-storage-and-retention">Storage, retention &amp; long-range trends</a><a href="#p-architecture-security-privacy">Security, privacy &amp; governance</a><a href="#p-build-vs-buy-decision-framework">Build vs Buy: decision framework</a><a href="#p-build-vs-buy-cloud-agnostic">Cloud-agnostic approach</a><a href="#p-build-vs-buy-cloud-specific">Cloud-specific approach</a><a href="#p-build-vs-buy-open-source">Open-source approach</a><a href="#p-build-vs-buy-tco">TCO model</a><a href="#p-landscape-overview">Landscape overview</a><a href="#p-landscape-catalog">Tool catalog</a><a href="#p-landscape-comparison">Comparison by need</a><a href="#p-metrics-metrics-catalog">Metrics catalog</a><a href="#p-metrics-data-to-collect">Data to collect</a><a href="#p-metrics-slos-alerting">SLOs &amp; alerting</a><a href="#p-metrics-evaluation">Evaluation &amp; quality measurement</a><a href="#p-ai-and-observability-index">AI for observability vs observability for AI</a><a href="#p-ai-and-observability-ai-for-observability">AI for observability</a><a href="#p-ai-and-observability-meta-observability">Meta-observability: observing the AI that observes</a><a href="#p-cloud-native-index">Cloud-native AI observability: Azure, AWS and GCP</a><a href="#p-cloud-native-aws">AWS: CloudWatch, AgentCore and OpenTelemetry</a><a href="#p-cloud-native-omni">Amazon CloudWatch Omni</a><a href="#p-cloud-native-azure">Azure: Foundry, Application Insights and OpenTelemetry</a><a href="#p-cloud-native-gcp">GCP: Cloud Observability, Vertex AI and OpenTelemetry</a><a href="#p-cloud-native-implementation-guide">Enterprise implementation guide: cloud-native AI observability</a><a href="#p-scoring-index">Online and offline scoring: overview</a><a href="#p-scoring-offline-scoring">Offline scoring</a><a href="#p-scoring-online-scoring">Online scoring</a><a href="#p-scoring-designing-scorers">Designing scorers</a><a href="#p-scoring-by-app-type">Scoring by application type</a><a href="#p-scoring-operating">Operating a scoring program</a><a href="#p-monitoring-overview">Monitoring by application type</a><a href="#p-monitoring-rag">Monitoring RAG applications</a><a href="#p-monitoring-agents">Monitoring agents &amp; multi-agent systems</a><a href="#p-monitoring-chatbots">Monitoring chatbots &amp; copilots</a><a href="#p-monitoring-tools-mcp-sql">Monitoring tools, MCP servers &amp; text-to-SQL</a><a href="#p-monitoring-voice-multimodal-batch">Voice, multimodal &amp; batch/pipeline workloads</a><a href="#p-monitoring-self-hosted-models">Monitoring self-hosted &amp; fine-tuned models</a><a href="#p-otel-updates-index">OpenTelemetry updates (GenAI, agents, Weaver)</a><a href="#p-otel-updates-genai-semconv">GenAI &amp; agentic semantic conventions</a><a href="#p-otel-updates-weaver-conformance">Weaver &amp; conformance</a><a href="#p-otel-updates-other-changes">Other OpenTelemetry changes to adopt</a><a href="#p-otel-updates-adoption-playbook">Adoption playbook</a><a href="#p-use-cases-index">Use cases: implementations on the open-source stack</a><a href="#p-use-cases-stack">The shared stack</a><a href="#p-use-cases-rag">Use case: RAG</a><a href="#p-use-cases-multi-agent">Use case: Multi-agent</a><a href="#p-use-cases-chatbot">Use case: Chatbot</a><a href="#p-use-cases-omni-style-dashboards">Omni-style Grafana dashboards</a><a href="#p-use-cases-adapting">Adapting the use cases to your app</a><a href="#p-rag-rag-observability-playbook">RAG playbook: latency, quality &amp; cost over any time range</a><a href="#p-rag-dashboards-and-queries">Dashboards &amp; queries</a><a href="#p-implementation-instrumentation">Instrumentation guide</a><a href="#p-implementation-collector-pipeline">Collector &amp; pipeline</a><a href="#p-implementation-evals-in-ci">Evals in CI/CD</a><a href="#p-operations-maturity-model">Observability maturity model</a><a href="#p-operations-runbooks">Runbooks</a><a href="#p-operations-checklists">Checklists</a><a href="#p-artifacts-index">HTML artifacts</a><a href="#p-glossary">Glossary</a><a href="#p-references">References</a></nav><main>
+<body><nav><h2>Contents</h2><a href="#p-index">Enterprise AI Observability Handbook</a><a href="#p-fundamentals-why-ai-observability">Why AI observability</a><a href="#p-fundamentals-llm-vs-traditional">How AI observability differs from traditional APM</a><a href="#p-fundamentals-telemetry-model">Telemetry model &amp; OpenTelemetry</a><a href="#p-architecture-reference-architecture">Reference architecture</a><a href="#p-architecture-design-patterns">Design patterns for AI observability</a><a href="#p-architecture-storage-and-retention">Storage, retention &amp; long-range trends</a><a href="#p-architecture-security-privacy">Security, privacy &amp; governance</a><a href="#p-build-vs-buy-decision-framework">Build vs Buy: decision framework</a><a href="#p-build-vs-buy-cloud-agnostic">Cloud-agnostic approach</a><a href="#p-build-vs-buy-cloud-specific">Cloud-specific approach</a><a href="#p-build-vs-buy-open-source">Open-source approach</a><a href="#p-build-vs-buy-tco">TCO model</a><a href="#p-landscape-overview">Landscape overview</a><a href="#p-landscape-catalog">Tool catalog</a><a href="#p-landscape-comparison">Comparison by need</a><a href="#p-metrics-metrics-catalog">Metrics catalog</a><a href="#p-metrics-data-to-collect">Data to collect</a><a href="#p-metrics-slos-alerting">SLOs &amp; alerting</a><a href="#p-metrics-evaluation">Evaluation &amp; quality measurement</a><a href="#p-ai-and-observability-index">AI for observability vs observability for AI</a><a href="#p-ai-and-observability-ai-for-observability">AI for observability</a><a href="#p-ai-and-observability-meta-observability">Meta-observability: observing the AI that observes</a><a href="#p-cloud-native-index">Cloud-native AI observability: Azure, AWS and GCP</a><a href="#p-cloud-native-aws">AWS: CloudWatch, AgentCore and OpenTelemetry</a><a href="#p-cloud-native-omni">Amazon CloudWatch Omni</a><a href="#p-cloud-native-azure">Azure: Foundry, Application Insights and OpenTelemetry</a><a href="#p-cloud-native-gcp">GCP: Cloud Observability, Vertex AI and OpenTelemetry</a><a href="#p-cloud-native-implementation-guide">Enterprise implementation guide: cloud-native AI observability</a><a href="#p-scoring-index">Online and offline scoring: overview</a><a href="#p-scoring-offline-scoring">Offline scoring</a><a href="#p-scoring-online-scoring">Online scoring</a><a href="#p-scoring-designing-scorers">Designing scorers</a><a href="#p-scoring-by-app-type">Scoring by application type</a><a href="#p-scoring-operating">Operating a scoring program</a><a href="#p-monitoring-overview">Monitoring by application type</a><a href="#p-monitoring-rag">Monitoring RAG applications</a><a href="#p-monitoring-agents">Monitoring agents &amp; multi-agent systems</a><a href="#p-monitoring-chatbots">Monitoring chatbots &amp; copilots</a><a href="#p-monitoring-tools-mcp-sql">Monitoring tools, MCP servers &amp; text-to-SQL</a><a href="#p-monitoring-voice-multimodal-batch">Voice, multimodal &amp; batch/pipeline workloads</a><a href="#p-monitoring-self-hosted-models">Monitoring self-hosted &amp; fine-tuned models</a><a href="#p-otel-updates-index">OpenTelemetry updates (GenAI, agents, Weaver)</a><a href="#p-otel-updates-genai-semconv">GenAI &amp; agentic semantic conventions</a><a href="#p-otel-updates-weaver-conformance">Weaver &amp; conformance</a><a href="#p-otel-updates-other-changes">Other OpenTelemetry changes to adopt</a><a href="#p-otel-updates-adoption-playbook">Adoption playbook</a><a href="#p-otel-updates-detailed-report">Detailed report: OpenTelemetry for AI observability, December 2026</a><a href="#p-use-cases-index">Use cases: implementations on the open-source stack</a><a href="#p-use-cases-stack">The shared stack</a><a href="#p-use-cases-rag">Use case: RAG</a><a href="#p-use-cases-multi-agent">Use case: Multi-agent</a><a href="#p-use-cases-chatbot">Use case: Chatbot</a><a href="#p-use-cases-omni-style-dashboards">Omni-style Grafana dashboards</a><a href="#p-use-cases-adapting">Adapting the use cases to your app</a><a href="#p-rag-rag-observability-playbook">RAG playbook: latency, quality &amp; cost over any time range</a><a href="#p-rag-dashboards-and-queries">Dashboards &amp; queries</a><a href="#p-implementation-instrumentation">Instrumentation guide</a><a href="#p-implementation-collector-pipeline">Collector &amp; pipeline</a><a href="#p-implementation-evals-in-ci">Evals in CI/CD</a><a href="#p-operations-maturity-model">Observability maturity model</a><a href="#p-operations-runbooks">Runbooks</a><a href="#p-operations-checklists">Checklists</a><a href="#p-artifacts-index">HTML artifacts</a><a href="#p-glossary">Glossary</a><a href="#p-references">References</a></nav><main>
 <p><em>Single-file edition generated from the Markdown sources. Diagrams render when online (Mermaid loads from a CDN); offline you see their source.</em></p>
 <section class="page" id="p-index"><h1 id="enterprise-ai-observability-handbook">Enterprise AI Observability Handbook</h1>
 <p>Guidance, architecture, design patterns and tooling choices for observing <strong>enterprise AI applications</strong> — RAG systems, agents, chatbots, copilots and more.</p>
@@ -7402,6 +7402,7 @@ set the variable it actually reads; verify with a test request that content is (
 <li><a href="#p-otel-updates-weaver-conformance">Weaver &amp; conformance</a>: checking, live-check, matchers, policies, CI, and results against this repo's demo apps.</li>
 <li><a href="#p-otel-updates-other-changes">Other OpenTelemetry changes</a>: spec, Collector, SDK/instrumentation and non-GenAI semconv items.</li>
 <li><a href="#p-otel-updates-adoption-playbook">Adoption playbook</a>: sequenced migration steps and a checklist.</li>
+<li><a href="#p-otel-updates-detailed-report">Detailed report</a>: the whole story in one document, with reference architecture diagrams, also as a <a href="../artifacts/otel-updates-report.pdf">PDF</a>.</li>
 </ul></section><section class="page" id="p-otel-updates-genai-semconv"><h1 id="genai-agentic-semantic-conventions">GenAI &amp; agentic semantic conventions</h1>
 <p>Source: <a href="https://github.com/open-telemetry/semantic-conventions-genai"><code>open-telemetry/semantic-conventions-genai</code></a>, release
 <a href="https://github.com/open-telemetry/semantic-conventions-genai/releases/tag/v0.1.0">v0.1.0</a>. Stability: <strong>Development</strong>. The registry declares a
@@ -7822,6 +7823,493 @@ and keep each exception documented).</p></section><section class="page" id="p-ot
 <li class="task-list-item"><input type="checkbox" disabled/> <code>deployment.environment.name</code> rolled out with dashboard changes</li>
 <li class="task-list-item"><input type="checkbox" disabled/> Weaver in CI (start report-only)</li>
 <li class="task-list-item"><input type="checkbox" disabled/> Library choices backed by conformance results</li>
+</ul></section><section class="page" id="p-otel-updates-detailed-report"><h1 id="detailed-report-opentelemetry-for-ai-observability-december-2026">Detailed report: OpenTelemetry for AI observability, December 2026</h1>
+<p><em>Version 1.0 · Prepared 3 December 2026 · Status of all GenAI conventions: <strong>Development</strong> (not stable).</em>
+A PDF copy of this report is at <a href="../artifacts/otel-updates-report.pdf"><code>docs/artifacts/otel-updates-report.pdf</code></a>.</p>
+<h2 id="1-executive-summary">1. Executive summary</h2>
+<ul>
+<li>The OpenTelemetry GenAI semantic conventions now have their <strong>own repository</strong>, <code>semantic-conventions-genai</code>, with a first release (<strong>v0.1.0</strong>) built on core semantic conventions <strong>v1.45.0</strong>. They were removed from the main repository in v1.42.0.</li>
+<li>v0.1.0 <strong>restructures metrics</strong>: per-operation duration histograms and per-kind token metrics replace the single <code>gen_ai.client.token.usage</code> histogram. Any dashboard, alert or cost query keyed on the old name needs a migration.</li>
+<li><strong>Agentic coverage is now broad</strong>: <code>invoke_agent</code>, <code>plan</code>, <code>execute_tool</code>, retrieval and memory operations, agent-run metrics, MCP and A2A spans and metrics, and the <code>gen_ai.evaluation.result</code> event.</li>
+<li><strong>Weaver</strong> (v0.28.0 tested) can check a registry, diff versions and, most usefully, <strong>live-check real telemetry</strong> against the conventions. The <code>semantic-conventions-conformance</code> project uses it to validate real instrumentation libraries.</li>
+<li>We ran Weaver live-check against this repository's three demo apps. It found a small number of fixable span problems (fixed in this change set) and a large, deliberate gap: our metrics use un-namespaced attributes and custom names that no registry declares.</li>
+<li><strong>Recommendation:</strong> adopt in the order of the <a href="#p-otel-updates-adoption-playbook">adoption playbook</a>: pin versions, measure, fix spans, dual-emit standard metrics, migrate dashboards, then namespace custom attributes. Do not change names and dashboards in the same release.</li>
+</ul>
+<h2 id="2-scope-and-method">2. Scope and method</h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Question</td>
+<td>What changed in OpenTelemetry for GenAI and agentic telemetry, what else should we adopt, and does our telemetry conform?</td>
+</tr>
+<tr>
+<td>Sources</td>
+<td>Repositories and release notes of <code>semantic-conventions-genai</code>, <code>semantic-conventions</code>, <code>semantic-conventions-conformance</code>, <code>weaver</code>, <code>opentelemetry-python-genai</code>, the specification and Collector changelogs; the opentelemetry.io blog for declarative configuration, OBI and profiles.</td>
+</tr>
+<tr>
+<td>Verification</td>
+<td>Weaver v0.28.0 binary run against <code>conformance/registry</code> and the three demo apps over OTLP; Collector, spec and semconv release notes read directly.</td>
+</tr>
+<tr>
+<td>Limits</td>
+<td>All GenAI items are Development stability. Release numbers move monthly. Items marked "verify" were taken from changelogs and not re-tested. Cloud cost and review figures in the diagrams are indicative and advisory.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="3-genai-semantic-conventions-v010">3. GenAI semantic conventions (v0.1.0)</h2>
+<h3 id="31-repository-and-versioning">3.1 Repository and versioning</h3>
+<p>The registry declares a dependency on core semconv v1.45.0 and uses Weaver's <code>definition/2</code> format. Version the GenAI conventions separately from HTTP, database and messaging conventions, and pin both. Release notes measure changes against core v1.41.0, the last release that still contained GenAI.</p>
+<h3 id="32-spans">3.2 Spans</h3>
+<table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>Span type</th>
+<th>Kind</th>
+<th>Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Model call</td>
+<td><code>gen_ai.client.inference</code></td>
+<td>client</td>
+<td><code>{operation} {request.model}</code></td>
+</tr>
+<tr>
+<td>Embeddings</td>
+<td><code>gen_ai.client.embeddings</code></td>
+<td>client</td>
+<td><code>{operation} {request.model}</code></td>
+</tr>
+<tr>
+<td>Agent invocation</td>
+<td><code>gen_ai.client.invoke_agent</code> / <code>gen_ai.invoke_agent.internal</code></td>
+<td>client / internal</td>
+<td><code>invoke_agent {agent.name}</code></td>
+</tr>
+<tr>
+<td>Planning</td>
+<td><code>gen_ai.plan.internal</code></td>
+<td>internal</td>
+<td><code>plan {agent.name}</code></td>
+</tr>
+<tr>
+<td>Tool execution</td>
+<td><code>gen_ai.execute_tool</code></td>
+<td>internal</td>
+<td><code>execute_tool {tool.name}</code></td>
+</tr>
+<tr>
+<td>Retrieval</td>
+<td><code>gen_ai.retrieval</code>, <code>gen_ai.retrieval.client</code></td>
+<td>internal / client</td>
+<td><code>{operation}</code> / <code>{operation} {data_source.id}</code></td>
+</tr>
+<tr>
+<td>Memory, fetch response, create agent, realtime</td>
+<td><code>gen_ai.memory.client</code>, <code>gen_ai.fetch_response.client</code>, <code>gen_ai.create_agent.client</code>, <code>gen_ai.realtime_inference.client</code></td>
+<td>client</td>
+<td>operation-specific</td>
+</tr>
+<tr>
+<td>MCP and A2A</td>
+<td><code>mcp.client</code>, <code>mcp.server</code>, <code>a2a.client</code>, <code>a2a.server</code></td>
+<td>client / server</td>
+<td><code>{mcp.method.name} {target}</code>, <code>{a2a.method.name}</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="33-metrics">3.3 Metrics</h3>
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Metrics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Duration</td>
+<td><code>gen_ai.client.operation.duration</code>, <code>gen_ai.client.inference.duration</code>, <code>gen_ai.client.embeddings.duration</code>, <code>gen_ai.client.invoke_agent.duration</code>, <code>gen_ai.execute_tool.duration</code>, <code>gen_ai.retrieval.duration</code></td>
+</tr>
+<tr>
+<td>Streaming</td>
+<td><code>gen_ai.client.inference.time_to_first_chunk</code>, <code>gen_ai.client.inference.time_per_output_chunk</code></td>
+</tr>
+<tr>
+<td>Server side</td>
+<td><code>gen_ai.server.request.duration</code>, <code>gen_ai.server.time_to_first_token</code>, <code>gen_ai.server.time_per_output_token</code></td>
+</tr>
+<tr>
+<td>Agent run</td>
+<td><code>gen_ai.invoke_agent.duration</code>, <code>gen_ai.invoke_agent.inference_calls</code>, <code>gen_ai.invoke_agent.tool_calls</code></td>
+</tr>
+<tr>
+<td>Tokens, counters</td>
+<td><code>gen_ai.client.inference.usage.input_tokens</code>, <code>…output_tokens</code>, <code>…cache_read.input_tokens</code>, <code>…cache_write.input_tokens</code>, <code>…reasoning.output_tokens</code></td>
+</tr>
+<tr>
+<td>Tokens, histograms</td>
+<td><code>gen_ai.client.inference.operation.input_tokens</code>, <code>…operation.output_tokens</code>, <code>gen_ai.client.embeddings.operation.input_tokens</code></td>
+</tr>
+<tr>
+<td>MCP</td>
+<td><code>mcp.client.operation.duration</code>, <code>mcp.server.operation.duration</code>, <code>mcp.client.session.duration</code>, <code>mcp.server.session.duration</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="34-events-and-entities">3.4 Events and entities</h3>
+<p>Events: <code>gen_ai.client.inference.operation.details</code> (content), <code>gen_ai.evaluation.result</code>, per-operation <code>*.exception</code>, realtime session started and ended. Entity: <code>gen_ai.main_agent</code> (its <code>gen_ai.main_agent.id</code> attribute is required).</p>
+<h3 id="35-content-capture">3.5 Content capture</h3>
+<table>
+<thead>
+<tr>
+<th><code>OTEL_INSTRUMENTATION_GENAI_CAPTURE_CONTENT</code></th>
+<th>Behaviour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>NO_CONTENT</code> (default)</td>
+<td>Nothing recorded</td>
+</tr>
+<tr>
+<td><code>SPAN_ONLY</code></td>
+<td>Content as span attributes</td>
+</tr>
+<tr>
+<td><code>EVENT_ONLY</code></td>
+<td>Content in the details event</td>
+</tr>
+<tr>
+<td><code>SPAN_AND_EVENT</code></td>
+<td>Both</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">Variable-name mismatch</p>
+<p>The specification uses <code>…_CAPTURE_CONTENT</code>. When researched, the Python <code>opentelemetry-util-genai</code> package still read <code>…_CAPTURE_MESSAGE_CONTENT</code>. Set the name your instrumentation version reads and verify with a canary prompt.</p>
+</div>
+<h2 id="4-agentic-conventions-in-practice">4. Agentic conventions in practice</h2>
+<pre class="highlight"><code class="language-text">invoke_agent  (agent run)
+ ├─ plan                 (optional planning step)
+ ├─ chat {model}         (inference, client)
+ ├─ execute_tool {tool}  (internal)
+ ├─ retrieval            (internal or client)
+ └─ invoke_agent {sub}   (sub-agent, internal)</code></pre>
+<table>
+<thead>
+<tr>
+<th>Handbook concern</th>
+<th>Standard signal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Steps and tool calls per run, loop detection</td>
+<td><code>gen_ai.invoke_agent.inference_calls</code>, <code>gen_ai.invoke_agent.tool_calls</code></td>
+</tr>
+<tr>
+<td>Tool latency and errors</td>
+<td><code>gen_ai.execute_tool.duration</code> with <code>error.type</code></td>
+</tr>
+<tr>
+<td>Tool servers</td>
+<td>MCP client and server spans and durations</td>
+</tr>
+<tr>
+<td>Agent-to-agent calls</td>
+<td>A2A spans</td>
+</tr>
+<tr>
+<td>Online scores</td>
+<td><code>gen_ai.evaluation.result</code> event</td>
+</tr>
+<tr>
+<td>Conversation continuity</td>
+<td><code>gen_ai.conversation.id</code>, plus a conversation-compacted attribute for context compaction</td>
+</tr>
+</tbody>
+</table>
+<h2 id="5-weaver">5. Weaver</h2>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>registry check</code></td>
+<td>Lint a registry and policies; CI gate for your conventions</td>
+</tr>
+<tr>
+<td><code>registry generate</code></td>
+<td>Render docs, code or dashboards from the registry</td>
+</tr>
+<tr>
+<td><code>registry diff</code></td>
+<td>Breaking-change report between registry versions</td>
+</tr>
+<tr>
+<td><code>registry stats</code></td>
+<td>Counts by signal and stability</td>
+</tr>
+<tr>
+<td><code>registry live-check</code></td>
+<td>Score real telemetry (OTLP, file, stdin) against the registry</td>
+</tr>
+<tr>
+<td><code>registry infer</code></td>
+<td>Draft a registry from observed telemetry</td>
+</tr>
+<tr>
+<td><code>registry emit</code></td>
+<td>Emit sample telemetry from a registry</td>
+</tr>
+<tr>
+<td><code>registry package</code>, <code>registry mcp</code></td>
+<td>Package a registry; expose it to AI tools</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Live-check essentials.</strong> Findings are <code>violation</code>, <code>improvement</code> or <code>information</code>. Spans must be bound to signals with <code>[[live-check.matchers]]</code>; dependency signals need <code>--include-unreferenced</code>; configuration is loaded with <code>--config</code>; custom checks are Rego in package <code>live_check_advice</code>; stop the receiver with an inactivity timeout or <code>POST localhost:4320/stop</code>.</p>
+<h2 id="6-conformance-project">6. Conformance project</h2>
+<p><code>semantic-conventions-conformance</code> runs scenario programs per language and library (GenAI, HTTP, database, browser) and validates the output with Weaver live-check. For GenAI it provides a mock LLM server, Rego policies (span-name format, required attributes per operation, content checks) and a per-tool <code>conformance.yaml</code>. The GenAI repository carries Python reference implementations and a compliance matrix.</p>
+<p>Use it to choose and pin instrumentation libraries: check which operations and attributes a library really emits before standardising on it.</p>
+<h2 id="7-results-for-the-demo-apps">7. Results for the demo apps</h2>
+<p><code>conformance/run.sh</code> starts live-check, runs the three apps for 20 seconds and summarises findings.</p>
+<table>
+<thead>
+<tr>
+<th>Finding class</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Embeddings span missing required <code>gen_ai.provider.name</code></td>
+<td><strong>Fixed</strong></td>
+</tr>
+<tr>
+<td><code>execute_tool</code> spans of kind <code>client</code> (convention: <code>internal</code>)</td>
+<td><strong>Fixed</strong></td>
+</tr>
+<tr>
+<td>Unknown span attributes (<code>app.*</code>, <code>rag.*</code>, <code>tool.*</code>)</td>
+<td><strong>Declared</strong> in <code>conformance/registry</code> (<code>app.common</code>)</td>
+</tr>
+<tr>
+<td>Embedding step span kind <code>internal</code> (convention: <code>client</code>)</td>
+<td>Open, small change</td>
+</tr>
+<tr>
+<td>Root spans of kind <code>server</code> carrying <code>invoke_agent</code></td>
+<td>Kept: Omni-style dashboards key on server-side roots</td>
+</tr>
+<tr>
+<td>Resource <code>deployment.environment</code></td>
+<td>Open: rename to <code>deployment.environment.name</code> with the dashboards</td>
+</tr>
+<tr>
+<td><code>gen_ai.main_agent</code> entity attribute <code>gen_ai.main_agent.id</code> missing</td>
+<td>Open: set when adopting the entity</td>
+</tr>
+<tr>
+<td>Metric attributes without a namespace (<code>model</code>, <code>agent</code>, <code>tenant</code>, <code>status</code>, …)</td>
+<td>Open by design: renaming changes every label, dashboard and alert</td>
+</tr>
+<tr>
+<td>App metrics (<code>rag.*</code>, <code>agent.*</code>, <code>chat.*</code>) not in any registry</td>
+<td>Open: declare them if you want them checked</td>
+</tr>
+</tbody>
+</table>
+<p>Finding counts scale with sample volume, so compare classes of finding between runs, not totals.</p>
+<h2 id="8-other-changes-to-adopt">8. Other changes to adopt</h2>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>Change</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Semconv</td>
+<td><code>deployment.environment</code> → <code>deployment.environment.name</code></td>
+<td>Roll out with dashboard label changes</td>
+</tr>
+<tr>
+<td>Semconv</td>
+<td><code>enduser.id</code> deprecation</td>
+<td>Do not put user identifiers on spans</td>
+</tr>
+<tr>
+<td>Spec</td>
+<td>Entities in the resource data model; env-var context propagation; Prometheus compatibility work</td>
+<td>Adopt entities with <code>gen_ai.main_agent</code>; use env-var propagation for subprocess agents</td>
+</tr>
+<tr>
+<td>Spec</td>
+<td>Profiles in public alpha</td>
+<td>Evaluate only; not for critical production</td>
+</tr>
+<tr>
+<td>Spec</td>
+<td>Declarative configuration stable (<code>opentelemetry-configuration</code> 1.0.0)</td>
+<td>Use for new services; Java agent support still experimental</td>
+</tr>
+<tr>
+<td>Collector</td>
+<td><code>queue_batch</code> replaces older batching settings; keepalive defaults changed</td>
+<td>Review before moving off 0.120.0; re-run <code>otelcol validate</code></td>
+</tr>
+<tr>
+<td>Instrumentation</td>
+<td>GenAI instrumentation for Python in <code>opentelemetry-python-genai</code></td>
+<td>Check each library against conformance results</td>
+</tr>
+<tr>
+<td>OBI</td>
+<td>eBPF instrumentation 1.0</td>
+<td>Zero-code telemetry for gateways and vector databases you cannot modify</td>
+</tr>
+</tbody>
+</table>
+<h2 id="9-reference-architectures">9. Reference architectures</h2>
+<p>The diagrams were produced with the archify-aws and archify-azure skills. Cost and Well-Architected figures are indicative and advisory, inferred from the drawing and not from deployed configuration; each diagram has one High finding that has not been analysed.</p>
+<h3 id="91-aws">9.1 AWS</h3>
+<p><img alt="AI observability on AWS" src="../diagrams/ai-observability-aws.png" /></p>
+<p>Interactive version: <a href="https://github.com/akashtalole/ai-observability/blob/main/docs/diagrams/ai-observability-aws.html"><code>ai-observability-aws.html</code></a>. Indicative cost about USD 15.50 per month (us-east-1) with 3 of 9 nodes priced.</p>
+<h3 id="92-azure">9.2 Azure</h3>
+<p><img alt="AI observability on Azure" src="../diagrams/ai-observability-azure.png" /></p>
+<p>Interactive version: <a href="https://github.com/akashtalole/ai-observability/blob/main/docs/diagrams/ai-observability-azure.html"><code>ai-observability-azure.html</code></a>. Indicative cost about USD 45.18 per month (eastus) with 3 of 9 nodes priced.</p>
+<h2 id="10-adoption-plan">10. Adoption plan</h2>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Do</th>
+<th>Verify</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Pin and inventory</td>
+<td>Record semconv core, GenAI conventions, Collector, SDK and Weaver versions</td>
+<td>One page listing each pin</td>
+</tr>
+<tr>
+<td>2. Measure</td>
+<td>Run <code>conformance/run.sh</code> or point live-check at a staging Collector fan-out</td>
+<td>Baseline <code>live_check.json</code> per release</td>
+</tr>
+<tr>
+<td>3. Fix spans</td>
+<td>Correct kinds and required attributes</td>
+<td>Span <code>violation</code> findings reach zero</td>
+</tr>
+<tr>
+<td>4. Content capture</td>
+<td>Set the variable your instrumentation reads; keep <code>NO_CONTENT</code> default and Collector redaction</td>
+<td>Canary prompt absent or present as intended</td>
+</tr>
+<tr>
+<td>5. Dual-emit metrics</td>
+<td>Emit standard <code>gen_ai.*</code> metrics beside your own for one release cycle</td>
+<td>Series agree on rates and percentiles</td>
+</tr>
+<tr>
+<td>6. Migrate dashboards and alerts</td>
+<td>Switch queries to standard metrics or recording-rule aliases</td>
+<td><code>scripts/verify_dashboards.py</code> passes</td>
+</tr>
+<tr>
+<td>7. Namespace attributes</td>
+<td>Move <code>model</code>, <code>agent</code>, <code>tenant</code> to <code>app.*</code> or GenAI names, one metric family at a time</td>
+<td>Cardinality unchanged; no empty panels</td>
+</tr>
+<tr>
+<td>8. Resource rename</td>
+<td><code>deployment.environment</code> → <code>deployment.environment.name</code></td>
+<td>Environment variable in dashboards still lists values</td>
+</tr>
+<tr>
+<td>9. Gate in CI</td>
+<td>Weaver <code>registry check</code>; live-check for new violations</td>
+<td>CI fails on a deliberately wrong attribute</td>
+</tr>
+<tr>
+<td>10. Re-check quarterly</td>
+<td>Read release notes; <code>registry diff</code> pinned against latest</td>
+<td>Dated entry in the pins page</td>
+</tr>
+</tbody>
+</table>
+<h2 id="11-risks-and-open-items">11. Risks and open items</h2>
+<table>
+<thead>
+<tr>
+<th>Risk</th>
+<th>Likelihood</th>
+<th>Impact</th>
+<th>Mitigation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GenAI names change again before stability</td>
+<td>High</td>
+<td>Dashboard and alert rework</td>
+<td>Pin versions; use recording-rule aliases; quarterly diff</td>
+</tr>
+<tr>
+<td>Content-capture variable mismatch leaks or drops content</td>
+<td>Medium</td>
+<td>Privacy or debugging gap</td>
+<td>Canary test per environment; Collector redaction</td>
+</tr>
+<tr>
+<td>Renaming metric attributes breaks panels</td>
+<td>Medium</td>
+<td>Empty dashboards, silent alerts</td>
+<td>Dual-emit window; verify script; one family at a time</td>
+</tr>
+<tr>
+<td>Library emits conventions incompletely</td>
+<td>Medium</td>
+<td>False confidence in conformance</td>
+<td>Choose libraries from conformance results</td>
+</tr>
+<tr>
+<td>Details taken from changelogs are stale</td>
+<td>Medium</td>
+<td>Wrong pin or setting</td>
+<td>Re-verify items marked "verify" before pinning</td>
+</tr>
+</tbody>
+</table>
+<p>Open items: the embedding span kind, <code>gen_ai.main_agent.id</code>, the <code>deployment.environment</code> rename, declaring app metrics in a registry, and analysing the High finding on each cloud diagram.</p>
+<h2 id="12-sources">12. Sources</h2>
+<ul>
+<li><a href="https://github.com/open-telemetry/semantic-conventions-genai/releases/tag/v0.1.0">semantic-conventions-genai v0.1.0</a></li>
+<li><a href="https://github.com/open-telemetry/weaver">OpenTelemetry Weaver</a></li>
+<li><a href="https://github.com/open-telemetry/semantic-conventions-conformance">semantic-conventions-conformance</a></li>
+<li><a href="https://github.com/open-telemetry/opentelemetry-python-genai">opentelemetry-python-genai</a></li>
+<li><a href="https://opentelemetry.io/blog/2026/stable-declarative-config/">Declarative configuration is stable</a></li>
+<li><a href="https://opentelemetry.io/blog/2026/obi-v1-release/">OBI v1.0.0</a></li>
+<li><a href="https://opentelemetry.io/blog/2026/profiles-alpha/">Profiles public alpha</a></li>
 </ul></section><section class="page" id="p-use-cases-index"><h1 id="use-cases-implementations-on-the-open-source-stack">Use cases: implementations on the open-source stack</h1>
 <p>Runnable reference implementations of the handbook's guidance using <strong>OpenTelemetry, Prometheus, Grafana, Loki and Tempo</strong> — no vendor SDKs, no API keys. Each use case ships an instrumented demo app, dashboards, alert rules and a runbook-linked failure-scenario simulator.</p>
 <table>
